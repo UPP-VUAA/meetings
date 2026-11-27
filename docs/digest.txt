@@ -1,39 +1,31 @@
-PHOENIX-AREA POLICY MEETINGS — Week of November 20, 2026
+PHOENIX-AREA POLICY MEETINGS — Week of November 27, 2026
 Urban Phoenix Project & Valley Urban Action Alliance
 Full tracker: https://urbanphoenixproject.github.io/meetings
 ==============================================================
 
-[CITY OF PHOENIX]  Site Plan Review Team: 2608 West Van Buren Street
-  Friday, November 20, 2026  |  9:00 AM
+[CITY OF PHOENIX]  Site Plan Review Team: 3955 South 20th Street
+  Monday, November 30, 2026  |  3:00 PM
   City of Phoenix (see notice PDF for location/virtual link)
-  Agenda: https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/november/Site_Plan_Review_Team__2608_West_Van_Buren_Street.pdf
+  Agenda: https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/november/Site_Plan_Review_Team__3955_South_20th_Street.pdf
   Agenda items: pending
 
-[CITY OF PHOENIX]  Public Safety and Justice Subcommittee
-  Monday, November 23, 2026  |  9:30 AM
-  City Council Chambers
+[CITY OF PHOENIX]  Camelback East Village Planning Committee
+  Tuesday, December 1, 2026  |  6:00 PM
+  City of Phoenix (see notice PDF for location/virtual link)
+  Agenda: https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/december/Camelback_East_Village_Planning_Committee.pdf
+  * zoning/villages/camelback-east.
+
+[CITY OF PHOENIX]  City Council Policy Session
+  Tuesday, December 1, 2026  |  2:30 PM
+  phoenix.gov
   Agenda: https://www.phoenix.gov/administration/departments/cityclerk/programs-services/other-public-meetings/notices.html
   Agenda items: pending
 
-[CITY OF PHOENIX]  Alhambra Village Planning Committee - Revised
-  Tuesday, November 24, 2026  |  6:00 PM
+[CITY OF PHOENIX]  Desert View Village Planning Committee
+  Tuesday, December 1, 2026  |  6:30 PM
   City of Phoenix (see notice PDF for location/virtual link)
-  Agenda: https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/november/Alhambra_Village_Planning_Committee_-_Revised.pdf
-  * zoning/villages/alhambra.
-
-[CITY OF PHOENIX]  Zoning Adjustment Hearing
-  Tuesday, November 24, 2026  |  9:00 AM
-  City of Phoenix (see notice PDF for location/virtual link)
-  Agenda: https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/november/Zoning_Adjustment_Hearing.pdf
-  * HEARING OFFICER and to the general public, that the CITY OF PHOENIX ZONING
-  * Department at 602-262-7927 or via electronic mail at zoning.adjustment@phoenix.gov. To
-
-[MAG]  MAG Regional Council
-  Wednesday, November 25, 2026  |  See agenda
-  302 N. 1st Ave, Suite 300, Phoenix AZ 85003 (hybrid)
-  Virtual: https://azmag.gov/About-Us/Calendar
-  Agenda: https://azmag.gov/Portals/0/Committee-Meetings/2026/RC/RC-2026-11-25-Agenda.pdf
-  Note: Estimated meeting date based on typical MAG Regional Council schedule. Confirm at azmag.gov/About-Us/Calendar. Agenda PDF (if posted): https://azmag.gov/Portals/0/Committee-Meetings/2026/RC/RC-2026-11-25-Agenda.pdf
+  Agenda: https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/december/Desert_View_Village_Planning_Committee.pdf
+  Agenda items: pending
 
 [MAG]  MAG Transportation Safety Committee
   Tuesday, December 1, 2026  |  See agenda
@@ -42,12 +34,38 @@ Full tracker: https://urbanphoenixproject.github.io/meetings
   Agenda: https://azmag.gov/Portals/0/Committee-Meetings/2026/TSC/TSC-2026-12-01-Agenda.pdf
   Note: Estimated meeting date based on typical MAG Transportation Safety Committee schedule. Confirm at azmag.gov/About-Us/Calendar. Agenda PDF (if posted): https://azmag.gov/Portals/0/Committee-Meetings/2026/TSC/TSC-2026-12-01-Agenda.pdf
 
+[CITY OF PHOENIX]  Assisted Housing Governing Board
+  Wednesday, December 2, 2026  |  2:30 PM
+  City of Phoenix (see notice PDF for location/virtual link)
+  Agenda: https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/december/Assisted_Housing_Governing_Board.pdf
+  * HOUSING GOVERNING BOARD and to the general public, that the ASSISTED HOUSING
+  * Assistant, Housing Department, at 602-495-6945/Voice or TTY: 7-1-1 as early as possible to coordinate
+
+[CITY OF PHOENIX]  City Council Formal Meeting
+  Wednesday, December 2, 2026  |  2:30 PM
+  phoenix.gov
+  Agenda: https://www.phoenix.gov/administration/departments/cityclerk/programs-services/other-public-meetings/notices.html
+  Agenda items: pending
+
 [MAG]  MAG ITS Committee
   Wednesday, December 2, 2026  |  See agenda
   302 N. 1st Ave, Suite 300, Phoenix AZ 85003 (hybrid)
   Virtual: https://azmag.gov/About-Us/Calendar
   Agenda: https://azmag.gov/Portals/0/Committee-Meetings/2026/ITS/ITS-2026-12-02-Agenda.pdf
   Note: Estimated meeting date based on typical MAG ITS Committee schedule. Confirm at azmag.gov/About-Us/Calendar. Agenda PDF (if posted): https://azmag.gov/Portals/0/Committee-Meetings/2026/ITS/ITS-2026-12-02-Agenda.pdf
+
+[CITY OF PHOENIX]  Public Safety and Justice Subcommittee
+  Wednesday, December 2, 2026  |  10:00 AM
+  City Council Chambers
+  Agenda: https://www.phoenix.gov/administration/departments/cityclerk/programs-services/other-public-meetings/notices.html
+  Agenda items: pending
+
+[MARICOPA COUNTY]  Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar
+  Thursday, December 3, 2026  |  9:00 AM
+  301 W. Jefferson St., Phoenix AZ 85003
+  Virtual: https://www.maricopa.gov/324 (see agenda for GoToWebinar access code)
+  Agenda: https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_12032026-3909?html=true
+  Agenda items: pending
 
 [CITY OF PHOENIX]  Planning Commission
   Thursday, December 3, 2026  |  6:00 PM
@@ -62,12 +80,43 @@ Full tracker: https://urbanphoenixproject.github.io/meetings
   * HEARING OFFICER and to the general public, that the CITY OF PHOENIX ZONING
   * Department at 602-262-7927 or via electronic mail at zoning.adjustment@phoenix.gov. To
 
+[CITY OF PHOENIX]  Deer Valley Village Planning Committee
+  Monday, December 7, 2026  |  6:00 PM
+  City of Phoenix (see notice PDF for location/virtual link)
+  Agenda: https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/december/Deer_Valley_Village_Planning_Committee.pdf
+  Agenda items: pending
+
+[CITY OF PHOENIX]  Encanto Village Planning Committee
+  Monday, December 7, 2026  |  6:00 PM
+  City of Phoenix (see notice PDF for location/virtual link)
+  Agenda: https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/december/Encanto_Village_Planning_Committee.pdf
+  * zoning/villages/encanto.
+
 [MAG]  MAG Regional Council Executive Committee
   Monday, December 7, 2026  |  See agenda
   302 N. 1st Ave, Suite 300, Phoenix AZ 85003 (hybrid)
   Virtual: https://azmag.gov/About-Us/Calendar
   Agenda: https://azmag.gov/Portals/0/Committee-Meetings/2026/EC/EC-2026-12-07-Agenda.pdf
   Note: Estimated meeting date based on typical MAG Regional Council Executive Committee schedule. Confirm at azmag.gov/About-Us/Calendar. Agenda PDF (if posted): https://azmag.gov/Portals/0/Committee-Meetings/2026/EC/EC-2026-12-07-Agenda.pdf
+
+[CITY OF PHOENIX]  Rio Vista Village Planning Committee
+  Tuesday, December 8, 2026  |  6:00 PM
+  City of Phoenix (see notice PDF for location/virtual link)
+  Agenda: https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/december/Rio_Vista_Village_Planning_Committee.pdf
+  Agenda items: pending
+
+[CITY OF PHOENIX]  South Mountain Village Planning Committee
+  Tuesday, December 8, 2026  |  6:00 PM
+  City of Phoenix (see notice PDF for location/virtual link)
+  Agenda: https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/december/South_Mountain_Village_Planning_Committee.pdf
+  * Presentation by John Dickson and Reed Henry with the Street Transportation
+
+[MARICOPA COUNTY]  Board of Supervisors - Planning and Zoning Items
+  Wednesday, December 9, 2026  |  9:00 AM
+  301 W. Jefferson St., Phoenix AZ 85003
+  Virtual: https://www.maricopa.gov/324
+  Agenda: https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_12092026-3908?html=true
+  Agenda items: pending
 
 [MAG]  MAG Management Committee
   Wednesday, December 9, 2026  |  See agenda
@@ -76,6 +125,12 @@ Full tracker: https://urbanphoenixproject.github.io/meetings
   Agenda: https://azmag.gov/Portals/0/Committee-Meetings/2026/MC/MC-2026-12-09-Agenda.pdf
   Note: Estimated meeting date based on typical MAG Management Committee schedule. Confirm at azmag.gov/About-Us/Calendar. Agenda PDF (if posted): https://azmag.gov/Portals/0/Committee-Meetings/2026/MC/MC-2026-12-09-Agenda.pdf
 
+[CITY OF PHOENIX]  Maryvale Village Planning Committee
+  Wednesday, December 9, 2026  |  6:00 PM
+  City of Phoenix (see notice PDF for location/virtual link)
+  Agenda: https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/december/Maryvale_Village_Planning_Committee.pdf
+  * zoning/villages/maryvale.
+
 [MAG]  MAG Environment & Sustainable Communities
   Thursday, December 10, 2026  |  See agenda
   302 N. 1st Ave, Suite 300, Phoenix AZ 85003 (hybrid)
@@ -83,12 +138,11 @@ Full tracker: https://urbanphoenixproject.github.io/meetings
   Agenda: https://azmag.gov/Portals/0/Committee-Meetings/2026/ESCC/ESCC-2026-12-10-Agenda.pdf
   Note: Estimated meeting date based on typical MAG Environment & Sustainable Communities schedule. Confirm at azmag.gov/About-Us/Calendar. Agenda PDF (if posted): https://azmag.gov/Portals/0/Committee-Meetings/2026/ESCC/ESCC-2026-12-10-Agenda.pdf
 
-[VALLEY METRO]  Valley Metro Board of Directors (RPTA & VMR)
-  Thursday, December 10, 2026  |  ~11:15 AM (estimate — verify)
-  101 N. 1st Ave, Suite 1400, Phoenix AZ 85003
-  Virtual: https://www.valleymetro.org/event/valley-metro-board-meetings
-  Agenda: https://www.valleymetro.org/about/boards-directors/board-book
-  Note: Valley Metro's website requires a manual check for confirmed dates and agenda. Visit valleymetro.org/about/boards-directors/board-book — boards typically meet on the third Thursday of each month.
+[CITY OF PHOENIX]  North Gateway Village Planning Committee
+  Thursday, December 10, 2026  |  6:00 PM
+  City of Phoenix (see notice PDF for location/virtual link)
+  Agenda: https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/december/North_Gateway_Village_Planning_Committee.pdf
+  Agenda items: pending
 
 [MAG]  MAG Active Transportation Committee
   Tuesday, December 15, 2026  |  See agenda
@@ -116,3 +170,17 @@ Full tracker: https://urbanphoenixproject.github.io/meetings
   Virtual: https://azmag.gov/About-Us/Calendar
   Agenda: https://azmag.gov/Portals/0/Committee-Meetings/2026/HSPS/HSPS-2026-12-17-Agenda.pdf
   Note: Estimated meeting date based on typical MAG Human Services & Public Safety Committee schedule. Confirm at azmag.gov/About-Us/Calendar. Agenda PDF (if posted): https://azmag.gov/Portals/0/Committee-Meetings/2026/HSPS/HSPS-2026-12-17-Agenda.pdf
+
+[VALLEY METRO]  Valley Metro Board of Directors (RPTA & VMR)
+  Thursday, December 17, 2026  |  ~11:15 AM (estimate — verify)
+  101 N. 1st Ave, Suite 1400, Phoenix AZ 85003
+  Virtual: https://www.valleymetro.org/event/valley-metro-board-meetings
+  Agenda: https://www.valleymetro.org/about/boards-directors/board-book
+  Note: Valley Metro's website requires a manual check for confirmed dates and agenda. Visit valleymetro.org/about/boards-directors/board-book — boards typically meet on the third Thursday of each month.
+
+[MAG]  MAG Regional Council
+  Wednesday, December 23, 2026  |  See agenda
+  302 N. 1st Ave, Suite 300, Phoenix AZ 85003 (hybrid)
+  Virtual: https://azmag.gov/About-Us/Calendar
+  Agenda: https://azmag.gov/Portals/0/Committee-Meetings/2026/RC/RC-2026-12-23-Agenda.pdf
+  Note: Estimated meeting date based on typical MAG Regional Council schedule. Confirm at azmag.gov/About-Us/Calendar. Agenda PDF (if posted): https://azmag.gov/Portals/0/Committee-Meetings/2026/RC/RC-2026-12-23-Agenda.pdf

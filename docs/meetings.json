@@ -1,24 +1,42 @@
 {
-  "generated": "2026-11-20T21:41:11.512563",
+  "generated": "2026-11-27T22:30:36.342096",
   "window_days": 28,
-  "count": 17,
+  "count": 28,
   "meetings": [
     {
-      "body": "Site Plan Review Team: 2608 West Van Buren Street",
-      "date": "2026-11-20",
-      "time": "9:00 AM",
+      "body": "Site Plan Review Team: 3955 South 20th Street",
+      "date": "2026-11-30",
+      "time": "3:00 PM",
       "location": "City of Phoenix (see notice PDF for location/virtual link)",
       "virtual_url": "",
-      "agenda_url": "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/november/Site_Plan_Review_Team__2608_West_Van_Buren_Street.pdf",
+      "agenda_url": "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/november/Site_Plan_Review_Team__3955_South_20th_Street.pdf",
       "source_label": "City of Phoenix",
       "relevant_items": [],
       "notes": ""
     },
     {
-      "body": "Public Safety and Justice Subcommittee",
-      "date": "2026-11-23",
-      "time": "9:30 AM",
-      "location": "City Council Chambers",
+      "body": "Camelback East Village Planning Committee",
+      "date": "2026-12-01",
+      "time": "6:00 PM",
+      "location": "City of Phoenix (see notice PDF for location/virtual link)",
+      "virtual_url": "",
+      "agenda_url": "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/december/Camelback_East_Village_Planning_Committee.pdf",
+      "source_label": "City of Phoenix",
+      "relevant_items": [
+        {
+          "title": "zoning/villages/camelback-east.",
+          "matched_keywords": [
+            "zoning"
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "body": "City Council Policy Session",
+      "date": "2026-12-01",
+      "time": "2:30 PM",
+      "location": "phoenix.gov",
       "virtual_url": "",
       "agenda_url": "https://www.phoenix.gov/administration/departments/cityclerk/programs-services/other-public-meetings/notices.html",
       "source_label": "City of Phoenix",
@@ -26,57 +44,15 @@
       "notes": ""
     },
     {
-      "body": "Alhambra Village Planning Committee - Revised",
-      "date": "2026-11-24",
-      "time": "6:00 PM",
+      "body": "Desert View Village Planning Committee",
+      "date": "2026-12-01",
+      "time": "6:30 PM",
       "location": "City of Phoenix (see notice PDF for location/virtual link)",
       "virtual_url": "",
-      "agenda_url": "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/november/Alhambra_Village_Planning_Committee_-_Revised.pdf",
+      "agenda_url": "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/december/Desert_View_Village_Planning_Committee.pdf",
       "source_label": "City of Phoenix",
-      "relevant_items": [
-        {
-          "title": "zoning/villages/alhambra.",
-          "matched_keywords": [
-            "zoning"
-          ]
-        }
-      ],
-      "notes": ""
-    },
-    {
-      "body": "Zoning Adjustment Hearing",
-      "date": "2026-11-24",
-      "time": "9:00 AM",
-      "location": "City of Phoenix (see notice PDF for location/virtual link)",
-      "virtual_url": "",
-      "agenda_url": "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/november/Zoning_Adjustment_Hearing.pdf",
-      "source_label": "City of Phoenix",
-      "relevant_items": [
-        {
-          "title": "HEARING OFFICER and to the general public, that the CITY OF PHOENIX ZONING",
-          "matched_keywords": [
-            "zoning"
-          ]
-        },
-        {
-          "title": "Department at 602-262-7927 or via electronic mail at zoning.adjustment@phoenix.gov. To",
-          "matched_keywords": [
-            "zoning"
-          ]
-        }
-      ],
-      "notes": ""
-    },
-    {
-      "body": "MAG Regional Council",
-      "date": "2026-11-25",
-      "time": "See agenda",
-      "location": "302 N. 1st Ave, Suite 300, Phoenix AZ 85003 (hybrid)",
-      "virtual_url": "https://azmag.gov/About-Us/Calendar",
-      "agenda_url": "https://azmag.gov/Portals/0/Committee-Meetings/2026/RC/RC-2026-11-25-Agenda.pdf",
-      "source_label": "MAG",
       "relevant_items": [],
-      "notes": "Estimated meeting date based on typical MAG Regional Council schedule. Confirm at azmag.gov/About-Us/Calendar. Agenda PDF (if posted): https://azmag.gov/Portals/0/Committee-Meetings/2026/RC/RC-2026-11-25-Agenda.pdf"
+      "notes": ""
     },
     {
       "body": "MAG Transportation Safety Committee",
@@ -90,6 +66,41 @@
       "notes": "Estimated meeting date based on typical MAG Transportation Safety Committee schedule. Confirm at azmag.gov/About-Us/Calendar. Agenda PDF (if posted): https://azmag.gov/Portals/0/Committee-Meetings/2026/TSC/TSC-2026-12-01-Agenda.pdf"
     },
     {
+      "body": "Assisted Housing Governing Board",
+      "date": "2026-12-02",
+      "time": "2:30 PM",
+      "location": "City of Phoenix (see notice PDF for location/virtual link)",
+      "virtual_url": "",
+      "agenda_url": "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/december/Assisted_Housing_Governing_Board.pdf",
+      "source_label": "City of Phoenix",
+      "relevant_items": [
+        {
+          "title": "HOUSING GOVERNING BOARD and to the general public, that the ASSISTED HOUSING",
+          "matched_keywords": [
+            "housing"
+          ]
+        },
+        {
+          "title": "Assistant, Housing Department, at 602-495-6945/Voice or TTY: 7-1-1 as early as possible to coordinate",
+          "matched_keywords": [
+            "housing"
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "body": "City Council Formal Meeting",
+      "date": "2026-12-02",
+      "time": "2:30 PM",
+      "location": "phoenix.gov",
+      "virtual_url": "",
+      "agenda_url": "https://www.phoenix.gov/administration/departments/cityclerk/programs-services/other-public-meetings/notices.html",
+      "source_label": "City of Phoenix",
+      "relevant_items": [],
+      "notes": ""
+    },
+    {
       "body": "MAG ITS Committee",
       "date": "2026-12-02",
       "time": "See agenda",
@@ -99,6 +110,28 @@
       "source_label": "MAG",
       "relevant_items": [],
       "notes": "Estimated meeting date based on typical MAG ITS Committee schedule. Confirm at azmag.gov/About-Us/Calendar. Agenda PDF (if posted): https://azmag.gov/Portals/0/Committee-Meetings/2026/ITS/ITS-2026-12-02-Agenda.pdf"
+    },
+    {
+      "body": "Public Safety and Justice Subcommittee",
+      "date": "2026-12-02",
+      "time": "10:00 AM",
+      "location": "City Council Chambers",
+      "virtual_url": "",
+      "agenda_url": "https://www.phoenix.gov/administration/departments/cityclerk/programs-services/other-public-meetings/notices.html",
+      "source_label": "City of Phoenix",
+      "relevant_items": [],
+      "notes": ""
+    },
+    {
+      "body": "Planning and Zoning Commission Meeting - BOS Auditorium & GoTo Webinar",
+      "date": "2026-12-03",
+      "time": "9:00 AM",
+      "location": "301 W. Jefferson St., Phoenix AZ 85003",
+      "virtual_url": "https://www.maricopa.gov/324 (see agenda for GoToWebinar access code)",
+      "agenda_url": "https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_12032026-3909?html=true",
+      "source_label": "Maricopa County",
+      "relevant_items": [],
+      "notes": ""
     },
     {
       "body": "Planning Commission",
@@ -143,6 +176,35 @@
       "notes": ""
     },
     {
+      "body": "Deer Valley Village Planning Committee",
+      "date": "2026-12-07",
+      "time": "6:00 PM",
+      "location": "City of Phoenix (see notice PDF for location/virtual link)",
+      "virtual_url": "",
+      "agenda_url": "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/december/Deer_Valley_Village_Planning_Committee.pdf",
+      "source_label": "City of Phoenix",
+      "relevant_items": [],
+      "notes": ""
+    },
+    {
+      "body": "Encanto Village Planning Committee",
+      "date": "2026-12-07",
+      "time": "6:00 PM",
+      "location": "City of Phoenix (see notice PDF for location/virtual link)",
+      "virtual_url": "",
+      "agenda_url": "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/december/Encanto_Village_Planning_Committee.pdf",
+      "source_label": "City of Phoenix",
+      "relevant_items": [
+        {
+          "title": "zoning/villages/encanto.",
+          "matched_keywords": [
+            "zoning"
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
       "body": "MAG Regional Council Executive Committee",
       "date": "2026-12-07",
       "time": "See agenda",
@@ -152,6 +214,46 @@
       "source_label": "MAG",
       "relevant_items": [],
       "notes": "Estimated meeting date based on typical MAG Regional Council Executive Committee schedule. Confirm at azmag.gov/About-Us/Calendar. Agenda PDF (if posted): https://azmag.gov/Portals/0/Committee-Meetings/2026/EC/EC-2026-12-07-Agenda.pdf"
+    },
+    {
+      "body": "Rio Vista Village Planning Committee",
+      "date": "2026-12-08",
+      "time": "6:00 PM",
+      "location": "City of Phoenix (see notice PDF for location/virtual link)",
+      "virtual_url": "",
+      "agenda_url": "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/december/Rio_Vista_Village_Planning_Committee.pdf",
+      "source_label": "City of Phoenix",
+      "relevant_items": [],
+      "notes": ""
+    },
+    {
+      "body": "South Mountain Village Planning Committee",
+      "date": "2026-12-08",
+      "time": "6:00 PM",
+      "location": "City of Phoenix (see notice PDF for location/virtual link)",
+      "virtual_url": "",
+      "agenda_url": "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/december/South_Mountain_Village_Planning_Committee.pdf",
+      "source_label": "City of Phoenix",
+      "relevant_items": [
+        {
+          "title": "Presentation by John Dickson and Reed Henry with the Street Transportation",
+          "matched_keywords": [
+            "transportation"
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "body": "Board of Supervisors - Planning and Zoning Items",
+      "date": "2026-12-09",
+      "time": "9:00 AM",
+      "location": "301 W. Jefferson St., Phoenix AZ 85003",
+      "virtual_url": "https://www.maricopa.gov/324",
+      "agenda_url": "https://www.maricopa.gov/AgendaCenter/ViewFile/Agenda/_12092026-3908?html=true",
+      "source_label": "Maricopa County",
+      "relevant_items": [],
+      "notes": ""
     },
     {
       "body": "MAG Management Committee",
@@ -165,6 +267,24 @@
       "notes": "Estimated meeting date based on typical MAG Management Committee schedule. Confirm at azmag.gov/About-Us/Calendar. Agenda PDF (if posted): https://azmag.gov/Portals/0/Committee-Meetings/2026/MC/MC-2026-12-09-Agenda.pdf"
     },
     {
+      "body": "Maryvale Village Planning Committee",
+      "date": "2026-12-09",
+      "time": "6:00 PM",
+      "location": "City of Phoenix (see notice PDF for location/virtual link)",
+      "virtual_url": "",
+      "agenda_url": "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/december/Maryvale_Village_Planning_Committee.pdf",
+      "source_label": "City of Phoenix",
+      "relevant_items": [
+        {
+          "title": "zoning/villages/maryvale.",
+          "matched_keywords": [
+            "zoning"
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
       "body": "MAG Environment & Sustainable Communities",
       "date": "2026-12-10",
       "time": "See agenda",
@@ -176,15 +296,15 @@
       "notes": "Estimated meeting date based on typical MAG Environment & Sustainable Communities schedule. Confirm at azmag.gov/About-Us/Calendar. Agenda PDF (if posted): https://azmag.gov/Portals/0/Committee-Meetings/2026/ESCC/ESCC-2026-12-10-Agenda.pdf"
     },
     {
-      "body": "Valley Metro Board of Directors (RPTA & VMR)",
+      "body": "North Gateway Village Planning Committee",
       "date": "2026-12-10",
-      "time": "~11:15 AM (estimate \u2014 verify)",
-      "location": "101 N. 1st Ave, Suite 1400, Phoenix AZ 85003",
-      "virtual_url": "https://www.valleymetro.org/event/valley-metro-board-meetings",
-      "agenda_url": "https://www.valleymetro.org/about/boards-directors/board-book",
-      "source_label": "Valley Metro",
+      "time": "6:00 PM",
+      "location": "City of Phoenix (see notice PDF for location/virtual link)",
+      "virtual_url": "",
+      "agenda_url": "https://www.phoenix.gov/content/dam/phoenix/cityclerksite/publicmeetings/notices/2026/december/North_Gateway_Village_Planning_Committee.pdf",
+      "source_label": "City of Phoenix",
       "relevant_items": [],
-      "notes": "Valley Metro's website requires a manual check for confirmed dates and agenda. Visit valleymetro.org/about/boards-directors/board-book \u2014 boards typically meet on the third Thursday of each month."
+      "notes": ""
     },
     {
       "body": "MAG Active Transportation Committee",
@@ -229,6 +349,28 @@
       "source_label": "MAG",
       "relevant_items": [],
       "notes": "Estimated meeting date based on typical MAG Human Services & Public Safety Committee schedule. Confirm at azmag.gov/About-Us/Calendar. Agenda PDF (if posted): https://azmag.gov/Portals/0/Committee-Meetings/2026/HSPS/HSPS-2026-12-17-Agenda.pdf"
+    },
+    {
+      "body": "Valley Metro Board of Directors (RPTA & VMR)",
+      "date": "2026-12-17",
+      "time": "~11:15 AM (estimate \u2014 verify)",
+      "location": "101 N. 1st Ave, Suite 1400, Phoenix AZ 85003",
+      "virtual_url": "https://www.valleymetro.org/event/valley-metro-board-meetings",
+      "agenda_url": "https://www.valleymetro.org/about/boards-directors/board-book",
+      "source_label": "Valley Metro",
+      "relevant_items": [],
+      "notes": "Valley Metro's website requires a manual check for confirmed dates and agenda. Visit valleymetro.org/about/boards-directors/board-book \u2014 boards typically meet on the third Thursday of each month."
+    },
+    {
+      "body": "MAG Regional Council",
+      "date": "2026-12-23",
+      "time": "See agenda",
+      "location": "302 N. 1st Ave, Suite 300, Phoenix AZ 85003 (hybrid)",
+      "virtual_url": "https://azmag.gov/About-Us/Calendar",
+      "agenda_url": "https://azmag.gov/Portals/0/Committee-Meetings/2026/RC/RC-2026-12-23-Agenda.pdf",
+      "source_label": "MAG",
+      "relevant_items": [],
+      "notes": "Estimated meeting date based on typical MAG Regional Council schedule. Confirm at azmag.gov/About-Us/Calendar. Agenda PDF (if posted): https://azmag.gov/Portals/0/Committee-Meetings/2026/RC/RC-2026-12-23-Agenda.pdf"
     }
   ]
 }
