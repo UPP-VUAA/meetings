@@ -71,10 +71,10 @@ button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 <section class="band alt"><div class="wrap">
 <h2>What the data shows</h2>
 <div class="two find">
-<p><b>The busiest routes are the slowest.</b> The 20 routes with the most riders average 12.3 mph in the evening rush (4 to 6:30 PM), compared with 14.0 mph in the morning rush and 13.4 mph at midday. The other local routes and circulators average 13.6 mph in the evening rush.</p>
-<p><b>Downtown Phoenix is where buses crawl.</b> Between 7th Avenue and 7th Street, from Roosevelt to Lincoln, buses on all routes average 6.5 mph in the evening rush and 7.5 mph at midday, about half the speed of the rest of the system.</p>
-<p><b>The 4 PM hour is the slowest of the day.</b> On the 20 busiest routes, speeds fall from 13.7 mph at 10 AM to 12.0 mph between 4 and 5 PM, then recover after 6 PM.</p>
-<p><b>Indian School, Thomas and Van Buren are the slowest busy routes.</b> Among the busiest local routes, 41 Indian School Rd (10.4 mph), 29 Thomas Rd (10.9) and 3 Van Buren St (11.0) are the slowest in the evening rush.</p>
+<p><b>The busiest routes are the slowest.</b> The 20 routes with the most riders average 14.1 mph in the evening rush (4 to 6:30 PM), compared with 16.1 mph in the morning rush and 15.6 mph at midday. The other local routes and circulators average 15.1 mph in the evening rush.</p>
+<p><b>Downtown Phoenix is where buses crawl.</b> Between 7th Avenue and 7th Street, from Roosevelt to Lincoln, buses on all routes average 7.9 mph in the evening rush and 9.0 mph at midday, about half the speed of the rest of the system.</p>
+<p><b>The 4 PM hour is the slowest of the day.</b> On the 20 busiest routes, speeds bottom out between 4 and 5 PM, then recover after 6 PM.</p>
+<p><b>Thomas, Indian School and Camelback are the slowest busy routes.</b> Among the busiest local routes, 29 Thomas Rd (12.3 mph), 41 Indian School Rd (12.5) and 50 Camelback Rd (12.7) are the slowest in the evening rush.</p>
 </div>
 </div></section>
 
@@ -87,7 +87,7 @@ button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 </style>
 <section class="band"><div class="wrap">
 <h2>Speed by hour, 20 busiest routes</h2>
-<p class="mute">Average weekday speed in each hour. The evening rush is shown in red.</p>
+<p class="mute">Average weekday speed in each hour. The evening rush is shown in red. This chart counts every bus position, including time buses wait at transit centers, so its speeds run about 2 mph below the other figures on this page. The pattern through the day is the point.</p>
 <div class="hours" id="hours"></div>
 </div></section>
 
@@ -117,7 +117,7 @@ table.rt{border-collapse:collapse;width:100%;font-size:15px;min-width:640px}
 <h3>The rules</h3>
 <ul>
 <li>Weekdays only. Thanksgiving and the day after are left out, which leaves 33 weekdays.</li>
-<li>Positions within 300 meters of either end of a trip are left out, so buses waiting at the end of the line don't count.</li>
+<li>Time buses spend waiting between trips is left out. That means map squares within 300 meters of the first or last stop of any trip, squares where buses sat nearly still at every hour (under 4 mph at both midday and the evening rush), and squares where buses slowed to under a third of their midday speed only in the evening rush, which marks trips that turn around early. These are places like transit centers, park-and-rides and bus yards.</li>
 <li>Gaps under 10 seconds or over 3 minutes, and jumps faster than 70 mph, are dropped as GPS errors.</li>
 <li>Map squares are about 220 meters on a side. Each square shows the average of its own measurements and those of the squares around it, which evens out the difference between bus stops and the blocks between them. A square is drawn only if it has at least 10 measurements of its own and 40 with its neighbors in that time period.</li>
 <li>Route speeds use only the stretches each route serves in the morning, midday and evening, so a trip that only runs at some hours does not skew the comparison.</li>
@@ -130,6 +130,7 @@ table.rt{border-collapse:collapse;width:100%;font-size:15px;min-width:640px}
 <li>Seven weeks in fall, with school in session. Summer speeds may differ.</li>
 <li>Distance is measured in a straight line between positions taken about 30 seconds apart. On curves and at turns this undercounts distance a little, so speeds there read slightly low.</li>
 <li>Map squares combine both directions and every route that passes through them. A square at a busy stop includes boarding time.</li>
+<li>The speed-by-hour chart could not be cleaned the same way, so it includes waiting time at transit centers.</li>
 <li>Speeds are averaged by bus, not by rider. A slow stretch with few riders counts the same as a crowded one.</li>
 <li>Ridership figures are FY2025 annual boardings by route from Valley Metro, as listed on Wikipedia's Valley Metro Bus page. Route 30 (#20) and route 81 (#21) are about 900 riders apart for the year.</li>
 <li>Light rail and the Tempe Streetcar are left off the map, as are school trips.</li>
