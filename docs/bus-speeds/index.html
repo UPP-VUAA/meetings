@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valley bus speeds</title>
+<meta name="claude:search" content="A bus speed scorecard for Valley Metro bus routes in the Phoenix area, built from six weeks of GPS positions. An interactive map colors each short stretch of street by average bus speed, with switches for time of day and for all routes or the 20 busiest. Below it, a sortable route table, a speed-by-hour chart, and the method and limits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1316);--ink:light-dark(#15181b,#eef0f2);--mute:light-dark(#5b636b,#a3abb3);--line:light-dark(#e2e5e8,#2a3036);--land:light-dark(#f2f0ec,#1a1f24);--red:#d93b2b;--blue:#2f6fd0;--panel:light-dark(#f6f7f8,#161b20)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0 0 .3em}
+h1{font-size:clamp(36px,6vw,52px)}h2{font-size:clamp(28px,4vw,40px)}
+.band{padding:clamp(24px,4vw,56px) max(4vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+p{max-width:68ch}.mute{color:var(--mute)}.scroll{overflow-x:auto}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:start}
+@media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}}
+.kick{font-weight:600;color:var(--red);margin:0 0 6px;font-size:14px}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#mapbox{position:relative;background:var(--land);border-radius:10px;overflow:hidden}
+#map{display:block;width:100%;height:auto;touch-action:pan-y}
+#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:4px 8px;border-radius:6px;display:none;white-space:nowrap}
+#load{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute)}
+.key{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;margin-top:10px;color:var(--mute)}
+.key i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:5px}
+.fig{border-top:2px solid var(--ink);padding:10px 0 14px}
+.fig b{display:block;font:800 40px/1 "Barlow Condensed",sans-serif}
+.fig span{font-size:14px;color:var(--mute)}
+.fig.hot b{color:var(--red)}
+.slow{font-size:14px;width:100%;border-collapse:collapse}.slow td{padding:4px 0;border-bottom:1px solid var(--line)}.slow td:last-child{text-align:right;font-weight:600}
+</style>
+<section class="band"><div class="wrap">
+<p class="kick">Valley Metro bus speed scorecard</p>
+<h1>Valley buses slow to a crawl downtown and in the 4 PM hour</h1>
+<p class="mute">Average bus speed on every stretch of about 220 meters along Valley Metro bus routes. Weekdays, November 2 to December 18, 2026. Time at stops and red lights is counted, because riders sit through it too.</p>
+<div class="top">
+<div>
+<div class="ctrl" role="group" aria-label="Routes">
+<button id="s-top" aria-pressed="true">20 busiest routes</button><button id="s-all" aria-pressed="false">All bus routes</button>
+</div>
+<div class="ctrl" role="group" aria-label="Time of day" id="wins"></div>
+<div id="mapbox"><canvas id="map" width="1000" height="690" aria-label="Map of bus speeds"></canvas><div id="tip"></div><div id="load">Loading map data…</div></div>
+<div class="key" id="key"></div>
+</div>
+<aside>
+<div class="fig hot"><b id="f-share">–</b><span id="f-share-l">of mapped stretches average under 8 mph</span></div>
+<div class="fig hot"><b id="f-dt">–</b><span>average in downtown Phoenix (7th Ave to 7th St, Roosevelt to Lincoln)</span></div>
+<div class="fig"><b id="f-all">–</b><span id="f-all-l">all mapped routes combined</span></div>
+<div class="fig"><span>Slowest routes in this view</span><table class="slow" id="slow"></table></div>
+</aside>
+</div>
+</div></section>
+
+<style>
+.alt{background:var(--panel)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px 40px}
+.find b{color:var(--red)}.find{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+</style>
+<section class="band alt"><div class="wrap">
+<h2>What the data shows</h2>
+<div class="two find">
+<p><b>The busiest routes are the slowest.</b> The 20 routes with the most riders average 12.3 mph in the evening rush (4 to 6:30 PM), compared with 14.0 mph in the morning rush and 13.4 mph at midday. The other local routes and circulators average 13.6 mph in the evening rush.</p>
+<p><b>Downtown Phoenix is where buses crawl.</b> Between 7th Avenue and 7th Street, from Roosevelt to Lincoln, buses on all routes average 6.5 mph in the evening rush and 7.5 mph at midday, about half the speed of the rest of the system.</p>
+<p><b>The 4 PM hour is the slowest of the day.</b> On the 20 busiest routes, speeds fall from 13.7 mph at 10 AM to 12.0 mph between 4 and 5 PM, then recover after 6 PM.</p>
+<p><b>Indian School, Thomas and Van Buren are the slowest busy routes.</b> Among the busiest local routes, 41 Indian School Rd (10.4 mph), 29 Thomas Rd (10.9) and 3 Van Buren St (11.0) are the slowest in the evening rush.</p>
+</div>
+</div></section>
+
+<style>
+.hours{display:grid;gap:4px;max-width:760px}
+.hr{display:grid;grid-template-columns:56px minmax(0,1fr) 44px;align-items:center;gap:10px;font-size:14px}
+.hr div{height:18px;background:var(--blue);border-radius:0 4px 4px 0}
+.hr.pk div{background:var(--red)}
+.hr span:last-child{text-align:right;font-weight:600}
+</style>
+<section class="band"><div class="wrap">
+<h2>Speed by hour, 20 busiest routes</h2>
+<p class="mute">Average weekday speed in each hour. The evening rush is shown in red.</p>
+<div class="hours" id="hours"></div>
+</div></section>
+
+<style>
+table.rt{border-collapse:collapse;width:100%;font-size:15px;min-width:640px}
+.rt th,.rt td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right}
+.rt th:nth-child(-n+2),.rt td:nth-child(-n+2){text-align:left}
+.rt th{cursor:pointer;font-size:13px;color:var(--mute);white-space:nowrap}
+.rt td.lo{color:var(--red);font-weight:600}
+</style>
+<section class="band alt"><div class="wrap">
+<h2>Every route, ranked</h2>
+<p class="mute">Average mph with stops included, measured on the same stretches of each route in every period. Select a column heading to sort. Riders are FY2025 annual boardings.</p>
+<div class="ctrl" role="group" aria-label="Route type" id="groups"></div>
+<div class="scroll"><table class="rt" id="rt"><thead><tr><th data-k="name">Route</th><th data-k="long">Name</th><th data-k="riders">Riders</th><th data-k="am_peak">Morning rush</th><th data-k="midday">Midday</th><th data-k="pm_peak">Evening rush</th><th data-k="chg">Rush vs midday</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<style>.meth h3{font-size:17px;margin:1.4em 0 .3em}.meth li{max-width:68ch}</style>
+<section class="band meth"><div class="wrap">
+<h2>How the speeds are measured</h2>
+<div class="two">
+<div>
+<h3>The data</h3>
+<p>Valley Metro publishes the location of every bus about every 30 seconds in its public real-time feed. We saved every position from November 2 to December 18, 2026: 53.8 million positions. Valley Metro's schedule file links each bus trip to its route.</p>
+<h3>What average speed means here</h3>
+<p>Speed is the distance between two back-to-back positions of the same bus on the same trip, divided by the time between them. Totals are added up before dividing (total miles ÷ total hours). Time at stops, at red lights and in traffic counts, since that is time a rider spends on board. Time waiting at the ends of the line does not.</p>
+<h3>The rules</h3>
+<ul>
+<li>Weekdays only. Thanksgiving and the day after are left out, which leaves 33 weekdays.</li>
+<li>Positions within 300 meters of either end of a trip are left out, so buses waiting at the end of the line don't count.</li>
+<li>Gaps under 10 seconds or over 3 minutes, and jumps faster than 70 mph, are dropped as GPS errors.</li>
+<li>Map squares are about 220 meters on a side. Each square shows the average of its own measurements and those of the squares around it, which evens out the difference between bus stops and the blocks between them. A square is drawn only if it has at least 10 measurements of its own and 40 with its neighbors in that time period.</li>
+<li>Route speeds use only the stretches each route serves in the morning, midday and evening, so a trip that only runs at some hours does not skew the comparison.</li>
+<li>Time periods: morning rush 6 to 9 AM, midday 10 AM to 2 PM, evening rush 4 to 6:30 PM, full day 5 AM to 9 PM, late evening 9 PM to end of service.</li>
+</ul>
+</div>
+<div>
+<h3>Limits</h3>
+<ul>
+<li>Seven weeks in fall, with school in session. Summer speeds may differ.</li>
+<li>Distance is measured in a straight line between positions taken about 30 seconds apart. On curves and at turns this undercounts distance a little, so speeds there read slightly low.</li>
+<li>Map squares combine both directions and every route that passes through them. A square at a busy stop includes boarding time.</li>
+<li>Speeds are averaged by bus, not by rider. A slow stretch with few riders counts the same as a crowded one.</li>
+<li>Ridership figures are FY2025 annual boardings by route from Valley Metro, as listed on Wikipedia's Valley Metro Bus page. Route 30 (#20) and route 81 (#21) are about 900 riders apart for the year.</li>
+<li>Light rail and the Tempe Streetcar are left off the map, as are school trips.</li>
+</ul>
+<h3>Sources</h3>
+<ul>
+<li><a href="https://www.transit.land/feeds/f-valleymetro~rt">Valley Metro GTFS Realtime feed</a> and schedule, CC BY 4.0.</li>
+<li><a href="https://en.wikipedia.org/wiki/Valley_Metro_Bus_(Phoenix)">Valley Metro Bus route table, FY2025 ridership</a>.</li>
+<li>Method adapted from Michael McLean's <a href="https://michaelmclean.me/">CTA bus speed scorecard</a> and the Active Transportation Alliance's <a href="https://chi.streetsblog.org/2018/11/05/active-trans-bus-report-cards-highlight-the-need-for-more-time-saving-features">2018 bus report cards</a>.</li>
+</ul>
+</div>
+</div>
+<p class="mute" style="margin-top:2em;font-size:13px">Valley Urban Action Alliance · 12/2026</p>
+</div></section>
+
+<script>
+{
+const BINS=[[6,'#8e1b16','Under 6'],[8,'#d93b2b','6–8'],[10,'#f19a7f','8–10'],[12,'#c9c4bb','10–12'],[15,'#9cc3ee','12–15'],[20,'#3f86dc','15–20'],[1e9,'#17459a','20+']];
+const WINS=[['pm_peak','Evening rush'],['am_peak','Morning rush'],['midday','Midday'],['day','Full day'],['evening','Late evening']];
+const col=v=>BINS.find(b=>v<b[0])[1];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+let D=null,scope='top',win='pm_peak',grp='top',sortK='pm_peak',sortD=1;
+const $=id=>document.getElementById(id);
+$('key').innerHTML='<span>Miles per hour:</span>'+BINS.map(b=>`<span><i style="background:${b[1]}"></i>${b[2]}</span>`).join('');
+$('wins').innerHTML=WINS.map(w=>`<button data-w="${w[0]}" aria-pressed="${w[0]===win}">${w[1]}</button>`).join('');
+const GROUPS=[['top','20 busiest'],['Local Bus','Local'],['Neighborhood Circulators','Circulators'],['Express & RAPID Bus','Express and RAPID']];
+$('groups').innerHTML=GROUPS.map(g=>`<button data-g="${esc(g[0])}" aria-pressed="${g[0]===grp}">${g[1]}</button>`).join('');
+
+let B={s:33.235,n:33.72,w:-112.485,e:-111.632};const K=Math.cos(33.45*Math.PI/180);
+const cv=$('map'),cx=cv.getContext('2d');let grid=new Map(),PX=[1,1];
+const CITIES=[['Phoenix',33.4484,-112.074],['Tempe',33.4255,-111.94],['Mesa',33.4152,-111.8315],['Glendale',33.5387,-112.186],['Scottsdale',33.4942,-111.9261],['Chandler',33.3062,-111.8413],['Gilbert',33.3528,-111.789]];
+function size(){const w=cv.clientWidth||1000,dpr=window.devicePixelRatio||1,h=w*(B.n-B.s)/((B.e-B.w)*K);cv.width=w*dpr;cv.height=h*dpr;cv.style.height=h+'px';cx.setTransform(dpr,0,0,dpr,0,0);return[w,h]}
+function fit(){const L=D[scope],la=L.map(c=>c[0]).sort((a,b)=>a-b),lo=L.map(c=>c[1]).sort((a,b)=>a-b),q=(a,p)=>a[Math.floor(p*(a.length-1))];
+ let s=q(la,.002),n=q(la,.998),w=q(lo,.002),e=q(lo,.998);const py=(n-s)*.04+.004,pxx=(e-w)*.04+.004;B={s:s-py,n:n+py,w:w-pxx,e:e+pxx}}
+function draw(){
+ if(!D)return;fit();const[w,h]=size(),xs=lon=>(lon-B.w)/(B.e-B.w)*w,ys=lat=>(B.n-lat)/(B.n-B.s)*h;
+ const cw=Math.max(1.6,0.0024/(B.e-B.w)*w),ch=Math.max(1.6,0.002/(B.n-B.s)*h),wi=D.W.indexOf(win)+2;
+ cx.clearRect(0,0,w,h);grid=new Map();PX=[cw,ch];
+ const L=D[scope].filter(c=>c[wi]!=null).sort((a,b)=>b[wi]-a[wi]);
+ for(const c of L){const x=xs(c[1])-cw/2,y=ys(c[0])-ch/2;cx.fillStyle=col(c[wi]);cx.fillRect(x,y,cw+.4,ch+.4);grid.set(Math.round(x/cw)+','+Math.round(y/ch),c)}
+ const ink=getComputedStyle(document.body).color;cx.font='600 13px Inter,sans-serif';cx.textAlign='center';
+ for(const[n,la,lo]of CITIES){const x=xs(lo),y=ys(la)-12;cx.lineWidth=4;cx.strokeStyle=getComputedStyle(document.body).backgroundColor;cx.strokeText(n,x,y);cx.fillStyle=ink;cx.fillText(n,x,y)}
+ stats(L,wi);
+}
+function stats(L,wi){
+ const v=L.map(c=>c[wi]);$('f-share').textContent=Math.round(v.filter(x=>x<8).length/Math.max(1,v.length)*100)+'%';
+ const dt=L.filter(c=>c[0]>=33.4433&&c[0]<=33.4585&&c[1]>=-112.0835&&c[1]<=-112.0652).map(c=>c[wi]).sort((a,b)=>a-b);
+ $('f-dt').textContent=dt.length?(dt.length/dt.reduce((a,x)=>a+1/x,0)).toFixed(1)+' mph':'–';
+ const R=D.routes.filter(r=>(scope==='top'?r.top20:r.group!=='Express & RAPID Bus')&&r[win]!=null);
+ const med=R.map(r=>r[win]).sort((a,b)=>a-b);$('f-all').textContent=med.length?med[med.length>>1].toFixed(1)+' mph':'–';
+ $('f-all-l').textContent=scope==='top'?'median route speed, 20 busiest routes':'median route speed, local routes and circulators';
+ $('slow').innerHTML=R.sort((a,b)=>a[win]-b[win]).slice(0,5).map(r=>`<tr><td>${esc(r.name)} ${esc(r.long)}</td><td>${r[win].toFixed(1)}</td></tr>`).join('');
+}
+cv.addEventListener('mousemove',e=>{const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;let best=null;
+ const[cw,ch]=PX;
+ for(let dx=-1;dx<=1&&!best;dx++)for(let dy=-1;dy<=1&&!best;dy++){const c=grid.get((Math.round(x/cw)+dx)+','+(Math.round(y/ch)+dy));if(c)best=c}
+ const t=$('tip');if(!best){t.style.display='none';return}const wi=D.W.indexOf(win)+2;
+ t.textContent=best[wi].toFixed(1)+' mph';t.style.display='block';t.style.left=Math.min(x+12,r.width-80)+'px';t.style.top=(y+12)+'px'});
+cv.addEventListener('mouseleave',()=>$('tip').style.display='none');
+
+function hours(){const H=D.hour.top,ks=Object.keys(H).map(Number),mx=Math.max(...ks.map(k=>H[k]));
+ const lab=h=>(h%12||12)+(h<12?' AM':' PM');
+ $('hours').innerHTML=ks.map(h=>`<div class="hr${h>=16&&h<=18?' pk':''}"><span>${lab(h)}</span><div style="width:${H[h]/mx*100}%"></div><span>${H[h].toFixed(1)}</span></div>`).join('')}
+function table(){
+ const R=D.routes.filter(r=>grp==='top'?r.top20:r.group===grp).map(r=>({...r,chg:r.pm_peak!=null&&r.midday?(r.pm_peak/r.midday-1)*100:null}));
+ R.sort((a,b)=>{const x=a[sortK],y=b[sortK];if(x==null)return 1;if(y==null)return-1;return(typeof x==='string'?x.localeCompare(y,undefined,{numeric:true}):x-y)*sortD});
+ const f=v=>v==null?'':v.toFixed(1);
+ $('rt').tBodies[0].innerHTML=R.map(r=>`<tr><td>${esc(r.name)}</td><td>${esc(r.long)}</td><td>${r.riders?r.riders.toLocaleString():''}</td><td>${f(r.am_peak)}</td><td>${f(r.midday)}</td><td class="${r.pm_peak!=null&&r.pm_peak<11?'lo':''}">${f(r.pm_peak)}</td><td>${r.chg==null?'':(r.chg>0?'+':'')+r.chg.toFixed(0)+'%'}</td></tr>`).join('');
+}
+document.addEventListener('claude:export',e=>e.detail.setRows('#rt',D?D.routes.map(r=>({Route:r.name,Name:r.long,Group:r.group,Riders:r.riders??'','Morning rush':r.am_peak??'',Midday:r.midday??'','Evening rush':r.pm_peak??''})):[]));
+const press=(sel,attr,val)=>document.querySelectorAll(sel).forEach(b=>b.setAttribute('aria-pressed',b.dataset[attr]===val));
+$('s-top').onclick=()=>{scope='top';$('s-top').setAttribute('aria-pressed',true);$('s-all').setAttribute('aria-pressed',false);draw()};
+$('s-all').onclick=()=>{scope='all';$('s-all').setAttribute('aria-pressed',true);$('s-top').setAttribute('aria-pressed',false);draw()};
+$('wins').onclick=e=>{const b=e.target.closest('button');if(!b)return;win=b.dataset.w;press('#wins button','w',win);draw()};
+$('groups').onclick=e=>{const b=e.target.closest('button');if(!b)return;grp=b.dataset.g;press('#groups button','g',grp);table()};
+$('rt').tHead.onclick=e=>{const k=e.target.dataset.k;if(!k)return;sortD=sortK===k?-sortD:(k==='riders'?-1:1);sortK=k;table()};
+const ro=new ResizeObserver(()=>draw());ro.observe($('mapbox'));
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',draw);
+new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+fetch('vm-data.json').then(r=>r.json()).then(j=>{D=j;$('load').remove();draw();hours();table()}).catch(()=>{$('load').textContent='Map data could not load.'});
+}
+</script>
+</body>
+</html>
